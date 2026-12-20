@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+ <title>KAZE — Kazenji Company</title>
+ <defs>
+  <linearGradient id="tile" x1=".2" y1="0" x2=".75" y2="1">
+   <stop stop-color="#098784"/><stop offset=".5" stop-color="#075767"/><stop offset="1" stop-color="#082338"/>
+  </linearGradient>
+  <linearGradient id="air" x2=".25" y2="1">
+   <stop stop-color="#f7fff9"/><stop offset="1" stop-color="#70fbd5"/>
+  </linearGradient>
+  <linearGradient id="fold" x1="0" x2=".8" y1="0" y2=".75">
+   <stop stop-color="#108f92"/><stop offset="1" stop-color="#65ffda"/>
+  </linearGradient>
+ </defs>
+ <path fill="url(#tile)" d="M128 3C231 3 253 16 253 128S231 253 128 253 3 240 3 128 25 3 128 3Z"/>
+ <path fill="url(#fold)" d="M90 140Q112 97 145 132C169 158 174 203 225 172C171 243 135 172 113 159Q99 152 90 155Z"/>
+ <path fill="url(#air)" d="M34 93C53 57 85 43 108 59C125 71 115 97 109 114C142 95 150 39 222 55C177 60 171 122 102 143C94 173 85 203 46 207C78 176 67 127 88 90C97 73 74 66 34 93Z"/>
+ <path fill="#69edce" d="M152 130C182 107 190 74 227 75C200 84 195 124 152 130Z"/>
+ <path fill="#35bdb2" d="M31 122Q44 97 76 90C57 101 57 122 31 122Z"/>
+</svg>

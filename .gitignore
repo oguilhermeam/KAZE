@@ -1,0 +1,7 @@
+/target/
+/*.log
+/KAZE-Windows.zip
+
+/dist/
+/KAZE-Source.zip
+/KAZE-Portable.zip
